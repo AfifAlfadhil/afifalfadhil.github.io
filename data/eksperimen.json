@@ -1,0 +1,91 @@
+[
+  {
+    "id": "memory",
+    "judul": "OMORI’s Memory Game",
+    "tipe": "Full-stack",
+    "deskripsi": "Game mencocokkan kartu bertema OMORI dengan animasi flip 3D. Tersedia versi berbasis browser dan versi Python dengan penyimpanan skor melalui backend.",
+    "poin": [
+      "Kartu diacak setiap permainan baru.",
+      "Musik latar dengan tombol hidup/mati."
+    ],
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "FastAPI",
+      "Pydantic"
+    ],
+    "links": {
+      "Repositori": "https://github.com/AfifAlfadhil/omori-memory-game",
+      "Demo": "https://afifalfadhil.github.io/omori-memory-game/"
+    }
+  },
+  {
+    "id": "morse",
+    "judul": "MorseFlow",
+    "tipe": "Pengembang",
+    "deskripsi": "Aplikasi penerjemah kode Morse menggunakan satu tombol, dengan durasi tekanan untuk membedakan titik dan garis.",
+    "poin": [
+      "Huruf terkunci setelah 0,5 detik diam, spasi kata setelah 1,2 detik.",
+      "Tersedia versi web dan versi desktop Python dengan OpenCV."
+    ],
+    "tags": [
+      "Web Audio API",
+      "JavaScript",
+      "Python",
+      "OpenCV"
+    ],
+    "links": {
+      "Repositori": "https://github.com/AfifAlfadhil/morse-code-translator",
+      "Demo": "https://afifalfadhil.github.io/morse-code-translator/"
+    }
+  },
+  {
+    "id": "mdedit",
+    "judul": "Markdown Editor dan Catatan",
+    "tipe": "Frontend",
+    "deskripsi": "Editor Markdown dengan dua mode penyuntingan, yaitu mode kode dan teks kaya, serta fitur pratinjau langsung.",
+    "poin": [
+      "Syntax highlighting memakai parser Lezer.",
+      "Ekstensi Tiptap: tabel, bubble menu, task item."
+    ],
+    "tags": [
+      "React",
+      "CodeMirror",
+      "Tiptap",
+      "TypeScript"
+    ],
+    "links": {}
+  },
+  {
+    "id": "shmup",
+    "judul": "2D Pixel Shooter",
+    "tipe": "Game programmer",
+    "deskripsi": "Game tembak-menembak 2D berbasis pixel art yang dikembangkan menggunakan Godot 4 dan GDScript.",
+    "poin": [],
+    "tags": [
+      "Godot 4",
+      "GDScript",
+      "Pixel art"
+    ],
+    "links": {
+      "Repositori": "https://github.com/AfifAlfadhil/2D-Pixel-Shooter-Game"
+    }
+  },
+  {
+    "id": "album",
+    "judul": "OMORI Photo Album",
+    "tipe": "Frontend",
+    "deskripsi": "Replika album foto Basil dari OMORI dengan fitur pembalik halaman dan musik latar.",
+    "poin": [],
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "links": {
+      "Repositori": "https://github.com/AfifAlfadhil/omori-photo-album",
+      "Demo": "https://afifalfadhil.github.io/omori-photo-album/"
+    }
+  }
+]

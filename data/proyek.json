@@ -1,0 +1,105 @@
+[
+  {
+    "id": "hillab",
+    "judul": "HillabKMS",
+    "tipe": "Full-stack dan pipeline RAG",
+    "deskripsi": "Sistem pencarian dokumen internal berbasis AI yang memungkinkan pengguna mengunggah PDF dan mengajukan pertanyaan dalam bahasa alami. Jawaban dilengkapi dengan referensi halaman dari dokumen sumber. Monorepo Next.js dan FastAPI, dijalankan dengan Docker Compose.",
+    "tags": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "FastAPI",
+      "Python",
+      "Qdrant",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "screenshot": [
+      "assets/hillab/beranda.png",
+      "assets/hillab/bot.png",
+      "assets/hillab/admin.png"
+    ],
+    "links": {
+      "Repositori": "https://github.com/Basingz/HillabKMS"
+    }
+  },
+  {
+    "id": "growpath",
+    "judul": "GrowPath",
+    "tipe": "Aplikasi web gamifikasi",
+    "deskripsi": "Habit tracker dengan konsep gamifikasi merawat tanaman digital. Menyelesaikan kebiasaan atau tugas memberi XP dan koin yang menumbuhkan tanaman digital, dan koin bisa dipakai di toko kustomisasi pot, frame, dan latar belakang.",
+    "tags": [
+      "PHP",
+      "Laravel",
+      "Vite"
+    ],
+    "screenshot": "assets/growpath/beranda.jpeg",
+    "links": {
+      "Repositori": "https://github.com/AfifAlfadhil/growpath"
+    }
+  },
+  {
+    "id": "campustix",
+    "judul": "CampusTix",
+    "tipe": "Full-stack monorepo",
+    "deskripsi": "Platform manajemen dan distribusi tiket acara kampus dengan tiga aplikasi terpisah: portal pembeli (B2C) dengan e-tiket QR, dashboard penyelenggara (B2B), dan panel admin. Dibangun sebagai monorepo Next.js dengan backend Node.js dan Neon PostgreSQL.",
+    "tags": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Neon PostgreSQL",
+      "QR Code"
+    ],
+    "screenshot": [
+      "assets/campustix/beranda.png",
+      "assets/campustix/tiket.png",
+      "assets/campustix/studio.png"
+    ],
+    "links": {
+      "Repositori": "https://github.com/AfifAlfadhil/campustix",
+      "Demo": "https://campustix.vercel.app/",
+      "Studio": "https://campustix-studio.vercel.app/"
+    }
+  },
+  {
+    "id": "saka",
+    "judul": "SAKA, Sistem Asisten Kampus UNS",
+    "tipe": "Backend dan AI",
+    "deskripsi": "Chatbot yang membantu mahasiswa S1 UNS memahami regulasi akademik berdasarkan SK dan pedoman resmi. Sistem juga mendukung pembacaan dokumen hasil pemindaian menggunakan OCR. Jawaban dibatasi pada dokumen resmi dan mencantumkan pasal sumbernya.",
+    "tags": [
+      "FastAPI",
+      "Python",
+      "Gemini 2.5 Flash",
+      "ChromaDB",
+      "Tesseract OCR",
+      "OpenCV"
+    ],
+    "screenshot": [
+      "assets/saka/ui.jpeg",
+      "assets/saka/chat.jpeg"
+    ],
+    "links": {
+      "Repositori": "https://github.com/AfifAlfadhil/sistemakademik"
+    }
+  },
+  {
+    "id": "movie",
+    "judul": "Movie",
+    "tipe": "Full-stack",
+    "deskripsi": "Aplikasi katalog film yang terintegrasi dengan TMDB API, dilengkapi fitur pencarian, filter genre, informasi film, dan daftar tontonan pribadi. Dibangun dengan Laravel dan Tailwind CSS.",
+    "tags": [
+      "PHP",
+      "Laravel",
+      "Blade",
+      "Tailwind CSS",
+      "Vite",
+      "TMDB API"
+    ],
+    "screenshot": "",
+    "links": {
+      "Repositori": "https://github.com/AfifAlfadhil/Movie"
+    }
+  }
+]

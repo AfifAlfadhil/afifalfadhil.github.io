@@ -1,0 +1,43 @@
+[
+  {
+    "kategori": "Frontend dan web",
+    "items": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "JavaScript",
+      "HTML dan CSS"
+    ]
+  },
+  {
+    "kategori": "Backend dan API",
+    "items": [
+      "FastAPI",
+      "Python",
+      "REST API",
+      "PostgreSQL",
+      "SQLAlchemy",
+      "Node.js"
+    ]
+  },
+  {
+    "kategori": "AI dan vector search",
+    "items": [
+      "Arsitektur RAG",
+      "Qdrant",
+      "ChromaDB",
+      "Gemini API",
+      "OCR (Tesseract, OpenCV)"
+    ]
+  },
+  {
+    "kategori": "DevOps dan analitik",
+    "items": [
+      "Docker dan Compose",
+      "Git dan GitHub",
+      "Power BI",
+      "EDA dan data cleaning"
+    ]
+  }
+]

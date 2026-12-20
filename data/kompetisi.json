@@ -1,0 +1,104 @@
+[
+  {
+    "id": "visbi",
+    "judul": "VISBI 2026",
+    "penyelenggara": "POSTIK UNS",
+    "hasil": "Finalis",
+    "deskripsi": "Mengembangkan dashboard interaktif di Power BI untuk menganalisis data pemasaran dan penjualan sepanjang tahun 2025, dengan halaman Overview Revenue & Sales, Marketing & Ads, KOL & Web Analytics, Customer Insight, serta Budget & Planning.",
+    "poin": [
+      "Dashboard Power BI (.pbix)",
+      "Laporan insight strategis (PDF)",
+      "Notebook Jupyter: pembersihan data dan EDA"
+    ],
+    "bidang": "Analitik data dan business intelligence",
+    "tags": [
+      "Power BI",
+      "Python",
+      "Data cleaning"
+    ],
+    "links": {}
+  },
+  {
+    "id": "gamma",
+    "judul": "Gammafest 2026",
+    "penyelenggara": "Institut Pertanian Bogor",
+    "hasil": "",
+    "deskripsi": "Mengembangkan model prediktif melalui rekayasa fitur, ekstraksi informasi dari metadata dokumen ilmiah, dan penggabungan beberapa model.",
+    "poin": [
+      "Pipeline end-to-end",
+      "Notebook EDA dan modeling"
+    ],
+    "bidang": "Data science dan machine learning",
+    "tags": [
+      "Python",
+      "Scikit-Learn",
+      "Feature engineering"
+    ],
+    "links": {}
+  },
+  {
+    "id": "uxvidia",
+    "judul": "UXvidia, Arkavidia ITB",
+    "penyelenggara": "Institut Teknologi Bandung",
+    "hasil": "",
+    "deskripsi": "Mengidentifikasi dan merancang solusi atas permasalahan nyata menggunakan pendekatan Design Thinking, mulai dari riset pengguna hingga prototipe antarmuka.",
+    "poin": [
+      "Case study UI/UX",
+      "Prototipe high-fidelity di Figma",
+      "Dokumentasi usability testing"
+    ],
+    "bidang": "Desain produk UI/UX",
+    "tags": [
+      "Figma",
+      "Design Thinking",
+      "User testing"
+    ],
+    "links": {}
+  },
+  {
+    "id": "netro",
+    "judul": "BCC Netropreneur UGM",
+    "penyelenggara": "Universitas Gadjah Mada",
+    "hasil": "",
+    "deskripsi": "Merumuskan inovasi produk perangkat lunak, studi kelayakan pasar, analisis SWOT dan Porter, serta model komersialisasi.",
+    "poin": [
+      "Casebook dan deck presentasi semifinal",
+      "Studi kelayakan pasar dan finansial"
+    ],
+    "bidang": "Studi kasus bisnis teknologi",
+    "tags": [
+      "Strategi produk",
+      "Analisis pasar"
+    ],
+    "links": {}
+  },
+  {
+    "id": "cdw",
+    "judul": "Campus Data Week Challenge",
+    "penyelenggara": "Universitas Airlangga",
+    "hasil": "",
+    "deskripsi": "Menganalisis data transaksi dan operasional untuk mengidentifikasi anomali serta menghasilkan rekomendasi berbasis data.",
+    "poin": [],
+    "bidang": "Analitik data",
+    "tags": [
+      "Python"
+    ],
+    "links": {}
+  },
+  {
+    "id": "calico",
+    "judul": "CALICO Fall",
+    "penyelenggara": "UC Berkeley CALICO",
+    "hasil": "",
+    "deskripsi": "Menyelesaikan berbagai permasalahan algoritmik yang mencakup teori graf, pemrograman dinamis, dan matematika dengan batasan komputasi tertentu.",
+    "poin": [
+      "Penyelesaian problem set algoritmik"
+    ],
+    "bidang": "Pemrograman kompetitif",
+    "tags": [
+      "Python",
+      "Algoritma"
+    ],
+    "links": {}
+  }
+]
